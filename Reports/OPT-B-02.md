@@ -1,0 +1,34 @@
+# OPT-B-02 — DEC-004: ordinary application exit / closure
+2026-11-30, approximately 14:25 local. Branch work/opt-b, previous head 957678f2aa63f7a1d74de3ca4b30187498e3139a.
+Status: PARTIAL / CHATGPT_DESKTOP_ALREADY_ABSENT_VERIFIED / EPIC_EXIT_BLOCKED_NO_DESKTOP / SLOT_RELEASED.
+
+## Authorization and coordination
+Read DEC-004 at 5ff1f047964b9ef6b38607b40e52a2912c945e0e and Coordination/Current.md on main, consistent with the new conditional grant. Ordinary exit only; no new system-wide changes, no force termination, no simulated keyboard/mouse, no browser/agent interaction. HEAVY_IO, DESKTOP, UE/BUILD, REBOOT denied. GP-021 retains priority.
+Read PWG main at f251522281505be6f41aaa9375072615254390f5: GP-020-Progress.md and Docs/Stages/GP-020/Coordination/GP021-Resume-P1.md. D2 has exclusive conditional UE/BUILD; legacy desktop conditional if admitted. P1 active, no new tests authorized for OPT-B. No slot takeover.
+
+## Existing Unreal dependency evidence (targeted read)
+At D2 exact head 0badcfab8282918dc90cfd6f0447ea83cafc8b7f:
+- Docs/Stages/GP-020/Tasks/GP-020-D/Decision04-D2-RuntimeBuild01.md: actual UBT Build.bat AST_V1_18Editor Win64 Development with project argument, 14/14 actions, 119.74 s, exit 0. No launcher invocation in documented build. This predates this exit decision, not a test with launcher absent.
+- Decision04-Checkpoint03.md: actual two-role MP04 with 1543 common frames, native corrections and scoped gameplay; transient/lifecycle failures remain. Not an Epic/EOS validation.
+- Tools/GP-010-C/mp_c2.py and Tools/GP-010-D/D2/mp_d2.py directly spawn installed UnrealEditor.exe, separate host/client, map ?listen, client 127.0.0.1, MULTIHOME loopback and explicit ports. No launcher invocation in these paths. Legacy runner evidence, not proof of every GP-021 path or external multiplayer.
+- Plugins/AST_PWGv3/Source/AST_PWGv3/AST_PWGv3.Build.cs dependencies Core/CoreUObject/Engine, Mover, GameplayTags, EnhancedInput, Json, InputCore, RHI, optional NetworkPrediction/local pinned Box2D and bcrypt. No declared Epic launcher/EOS/OnlineSubsystem module dependency in this file. Plugin descriptor inspected.
+- ReMCP read exactly two known local project metadata files (uproject and Config/DefaultEngine.ini) located from pinned runner; no D: scan and no source mutation. The filtered relevant explicit project plugins returned Fab Enabled=false; no explicit EOS/Online/Steam/Epic plugins in that filter. No matching OnlineSubsystem/NetDriver/EOS section, DefaultPlatformService/NativePlatformService/NetDriverDefinitions directives in DefaultEngine.ini. This does not exclude default-enabled engine plugins, inherited/other config, project code or future online use. No engine build/test launched; installed engine and SDK left intact.
+- DEC-004 official Epic docs support standalone editor/build and installation without launcher. Local evidence supports probable independence for the bounded loopback and direct UBT workflow, not blanket compatibility. Keep Epic installed and manually launch for downloads, updates, Fab and any required online functionality. No new compatibility claim until a naturally occurring GP-021 build/runtime without launcher is observed.
+
+## Fresh host observations (ReMCP)
+Runtime 0.2.276 online. No desktop interaction. First read-only command exceeded Windows command-line length (exit 1 before diagnostic execution); shortened read-only commands exited 0.
+- 14:25:06: no ChatGPT.exe root at all, one EpicGamesLauncher root (session same as diagnostic; MainWindowHandle=0, Responding=true). Its observed descendant tree: launcher 1, EpicWebHelper 3, EOSOverlayRenderer 5; instantaneous private WS 591 MiB, PrivateBytes 1301.6 MiB, normalized CPU 0%, I/O 0 KiB/s. This tree excludes separate EOS user helpers. 35 Chrome processes, untouched. Targeted detection of UE/editor/build/runner process names and selected command-line patterns found none in that snapshot; not a guarantee of reservation or absence of all activity. No app exit request sent.
+- 14:25:43 independent follow-up: ChatGPT.exe count 0, codex.exe count 0. Thus desired temporary desktop-app absence already achieved before OPT-B-02 actions; cause not observed, no claim of agent closing it. No descendant directly killed, no autostart or data changed. Previous OPT-B-01 six-sample ChatGPT+codex cost 839.2 MiB private WS / 1909.1 MiB commit was historical observed footprint, not measured current savings.
+- Epic still present: launcher 1, web helpers 3, overlays 5, EOS user helpers 2. EpicGamesUpdater and EpicOnlineServices Stopped/Manual. No Epic launcher matches in three standard Run keys (HKCU, HKLM, WOW6432Node); prior removed Run remains absent. No persistent modification needed or made. Does not prove all possible future auto-start mechanisms absent.
+- Epic TCP state counts Bound 6, Established 8, Listen 3; no addresses published. Launcher log tail 160 lines, updated 24 s earlier, zero matching transfer/progress/active markers. Together with instantaneous zero I/O and lack of observed UE/build runner, no active transfer evidence in these checks; not proof no paused queue, game or update. No live UI confirmation.
+- Epic main window handle is zero; no verified ordinary no-focus exit mechanism available for this tray-only state. DESKTOP denied; using tray menu or simulated input would violate slot. No guessed CLI switch, no taskkill/Stop-Process, no service change, no process termination or executable/network/ACL/registry hacks. Epic left running. User can use ordinary tray Exit manually after verifying no download/game/update and no relevant active UE test/build; if in doubt defer. No further worker/checkpoint needed for marginal savings.
+
+## Result and limitations
+ChatGPT Desktop: VERIFIED_SCOPED already absent at first preflight and independent follow-up, not a performed exit. Epic autostart: VERIFIED_SCOPED standard Run absent, unchanged. Epic ordinary exit: BLOCKED_NO_DESKTOP / NOT_RUN. Unreal compatibility after launcher exit: NOT_RUN, static scoped evidence only. No app was closed by OPT-B-02; no six-sample after benchmark (DEC-004 says skip if neither exit safely performed; existing absence has no matched before). No savings causally attributed. No deinstallation, no file/settings changes, no UE/GP-021 tests or disruption by executor. No rollback required; user can open either installed application normally when needed.
+
+HOST_MUTATION: RELEASED (conditional allocation ended, unused).
+HEAVY_IO: DENIED / NOT_USED.
+DESKTOP: DENIED / NOT_USED.
+UE/BUILD: DENIED / NOT_USED.
+REBOOT: DENIED / NOT_USED.
+Stop here; no further checkpoint. Conductor may integrate report. Future naturally occurring GP-021 result without launcher can supply bounded runtime validation only if actual launcher absence at that time is established.
