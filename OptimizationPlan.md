@@ -31,3 +31,6 @@ User requested this as a later phase, after current background and C: optimizati
 
 ## P7 — expanded C: optimization (DEC-006)
 Operator reopened C: storage and redundant application audit. OPT-E (read-only audit) → conductor exact batch approval → OPT-F (sole authorized executor), with disjoint light E audits overlapping approved F work. See [pipeline](Tasks/OPT-EF/Pipeline.md). P6 remains deferred. Existing protections and accepted evidence remain binding. No extra UE tests, no competing I/O or desktop use, no bulk deletion.
+
+## P8 — Unreal installation consolidation (DEC-007)
+Identify actual project/automation dependencies, installation types and unique components; propose retained installation and migration, only then validate and remove explicitly approved redundant installation. OPT-G first phase lightweight read-only; later migration/removal requires separate decision, user approval, exact recovery manifest and coordinated resources. E/F exclude engine targets. Targeted known engine/project association metadata on either drive permitted; P6 general D: audit deferred. See [assignment](Tasks/OPT-G/Assignment.md).

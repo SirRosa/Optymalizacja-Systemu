@@ -32,3 +32,6 @@ See [DEC-005](DEC-005.md). A/B closed with explicit deferrals; C offline accepte
 
 ## DEC-006 — P7 C: expanded audit/execution
 See [DEC-006](DEC-006.md) and [pipeline](../Tasks/OPT-EF/Pipeline.md). OPT-E ASSIGNED (read-only/light); OPT-F PLANNED / NOT_DISPATCHED; all mutation/heavy/desktop/build/reboot slots DENIED until explicit batch decision. E/F pipeline supersedes previous E Chrome proposal and reopens only C: optimization; GP-021 priority, D deferred, A/B closed, P4 deferred. No host changes.
+
+## DEC-007 — P8 Unreal installation consolidation
+See [DEC-007](DEC-007.md) and [OPT-G assignment](../Tasks/OPT-G/Assignment.md). OPT-G ASSIGNED for G1/G2 read-only/light, G3 plan only; G4/G5 NOT_AUTHORIZED. E/F exclude engine installation targets; F remains pending E batch. All G slots DENIED. GP-021 priority. Exact known installation metadata on either volume permitted; D: broad audit still deferred. No host changes.
