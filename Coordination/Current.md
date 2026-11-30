@@ -41,3 +41,6 @@ See [DEC-008](DEC-008.md). E01 ACCEPTED_SCOPED / inventory PARTIAL; E02 targeted
 
 ## DEC-009 — OPT-F first batch authorized
 See [DEC-009](DEC-009.md). User approved nine exact targets F01-01..09 subject to preservation and safety. OPT-F ASSIGNED, HOST_MUTATION conditional exclusive low-I/O only; all other slots DENIED. E02 and G continue disjoint lightweight read-only/offline work; no inspection of F's active targets. GP-021 priority; no heavy/desktop/build/reboot, D deferred. No host changes by conductor.
+
+## DEC-010 — OPT-G01 accepted scoped; G02 routing preparation
+See [DEC-010](DEC-010.md). A KEEP, B CONSOLIDATE_CANDIDATE, nominal 29.50 GiB on D:, physical UNKNOWN. Aura/LudusAI excluded from migration by operator; A unchanged. G02 read-only/offline, all G slots DENIED; G4/G5 not authorized. E/F existing assignments unchanged; GP-021 priority. No host changes.
