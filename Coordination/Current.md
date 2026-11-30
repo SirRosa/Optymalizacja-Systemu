@@ -56,3 +56,6 @@ See [DEC-013](DEC-013.md). F01 CLOSED_PARTIAL 3/9, 169,902,080 B verified alloca
 
 ## DEC-014 — OPT-G03 exclusive inventory window
 See [DEC-014](DEC-014.md). GP-021 confirmation conveyed by operator, D2 local compilation deferred until G release; offline allowed. G03 HEAVY_IO GRANTED_CONDITIONAL_EXCLUSIVE (one <=15-min checkpoint), HOST_MUTATION journal-only, DESKTOP/UE/BUILD/REBOOT DENIED. E/F host work paused. No migration/removal or engine/project changes. Await report and release.
+
+## DEC-015 — G03 accepted, all optimization resources released
+See [DEC-015](DEC-015.md). G03 INVENTORY_COMPLETE_SCOPED, B 30.4033 GiB observed allocated, modeled net 28.34–30.29 GiB not guaranteed, no actual reclaim. Journal retained. HEAVY_IO/HOST_MUTATION RELEASED; GP-021 MAY_RESUME under own admission. G paused for consolidation recovery/routing/approval review, E/F paused, no new grants. No installation changes or conductor host operations.
