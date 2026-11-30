@@ -38,3 +38,6 @@ See [DEC-007](DEC-007.md) and [OPT-G assignment](../Tasks/OPT-G/Assignment.md). 
 
 ## DEC-008 — E01 accepted; E02 active, F01 pending approval
 See [DEC-008](DEC-008.md). E01 ACCEPTED_SCOPED / inventory PARTIAL; E02 targeted larger candidate audit, read-only/light. F NOT_DISPATCHED pending operator selection of exact meaningful batch. All slots DENIED, G read-only independent, GP-021 priority, D deferred. No host changes.
+
+## DEC-009 — OPT-F first batch authorized
+See [DEC-009](DEC-009.md). User approved nine exact targets F01-01..09 subject to preservation and safety. OPT-F ASSIGNED, HOST_MUTATION conditional exclusive low-I/O only; all other slots DENIED. E02 and G continue disjoint lightweight read-only/offline work; no inspection of F's active targets. GP-021 priority; no heavy/desktop/build/reboot, D deferred. No host changes by conductor.
