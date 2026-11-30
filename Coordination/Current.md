@@ -17,3 +17,6 @@ HOST_MUTATION: DENIED; HEAVY_IO: DENIED; DESKTOP: DENIED; REBOOT: DENIED; UE/BUI
 
 ## Integracja i zamknięcie
 Dyrygent sprawdza commit, pliki, dowody i spójność z ograniczeniami. W przypadku PARTIAL rozdziela rzeczywisty bloker od niewykonanych prac; nie wymaga ponownego testowania dowodów zaakceptowanych. Dopiero po A/B i kontroli C zebrać decyzje użytkownika (opcjonalne usunięcia, ewentualny restart). Po uzgodnionym oknie walidacji potwierdzić trwałość ustawień i funkcjonalność, ocenić marginalne korzyści; zakończyć etap, gdy ryzyko przewyższa zysk. D: dopiero na odrębne polecenie. Raporty delegacji nie oznaczają pracy wykonawców: użytkownik uruchamia czaty ręcznie.
+
+## DEC-002 supersedes initial allocations and statuses
+See [DEC-002](DEC-002.md). OPT-A: PARTIAL / P0 identification and P1 static accepted; conditional exclusive HOST_MUTATION + HEAVY_IO for one checkpoint, with fresh admission. OPT-C: ACCEPTED_SCOPED offline, runtime NOT_RUN; released. OPT-B: read-only, waiting report. All other slots DENIED. No D work. Do not treat DEC-001 table as current for A/C. Release A slots upon report or admission failure.
