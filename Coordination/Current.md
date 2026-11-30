@@ -20,3 +20,6 @@ Dyrygent sprawdza commit, pliki, dowody i spójność z ograniczeniami. W przypa
 
 ## DEC-002 supersedes initial allocations and statuses
 See [DEC-002](DEC-002.md). OPT-A: PARTIAL / P0 identification and P1 static accepted; conditional exclusive HOST_MUTATION + HEAVY_IO for one checkpoint, with fresh admission. OPT-C: ACCEPTED_SCOPED offline, runtime NOT_RUN; released. OPT-B: read-only, waiting report. All other slots DENIED. No D work. Do not treat DEC-001 table as current for A/C. Release A slots upon report or admission failure.
+
+## DEC-003 — OPT-B
+See [DEC-003](DEC-003.md). OPT-B audit P2/P3/P5 ACCEPTED_SCOPED, implementation NOT_RUN, all B slots DENIED. Await user decision on ChatGPT Desktop/Epic ordinary exit; no other changes recommended. OPT-A conditional grant unchanged; OPT-C offline accepted; D deferred.
