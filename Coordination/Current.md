@@ -44,3 +44,6 @@ See [DEC-009](DEC-009.md). User approved nine exact targets F01-01..09 subject t
 
 ## DEC-010 — OPT-G01 accepted scoped; G02 routing preparation
 See [DEC-010](DEC-010.md). A KEEP, B CONSOLIDATE_CANDIDATE, nominal 29.50 GiB on D:, physical UNKNOWN. Aura/LudusAI excluded from migration by operator; A unchanged. G02 read-only/offline, all G slots DENIED; G4/G5 not authorized. E/F existing assignments unchanged; GP-021 priority. No host changes.
+
+## DEC-011 — E02 accepted, user exclusions, F01-02 hold
+See [DEC-011](DEC-011.md). Opera GX and Ubisoft Connect KEEP; E02 Aura installer/Codex/Battle.net/ScreenToGif pending exact decisions. F01-02 BuildBuddy installer HOLD due new identity (supersedes DEC-009 for that item); other eight F01 actions unchanged. E03 targeted read-only permitted, G existing read-only, GP-021 priority. No new grants or host changes.
