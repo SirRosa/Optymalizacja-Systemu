@@ -47,3 +47,6 @@ See [DEC-010](DEC-010.md). A KEEP, B CONSOLIDATE_CANDIDATE, nominal 29.50 GiB on
 
 ## DEC-011 — E02 accepted, user exclusions, F01-02 hold
 See [DEC-011](DEC-011.md). Opera GX and Ubisoft Connect KEEP; E02 Aura installer/Codex/Battle.net/ScreenToGif pending exact decisions. F01-02 BuildBuddy installer HOLD due new identity (supersedes DEC-009 for that item); other eight F01 actions unchanged. E03 targeted read-only permitted, G existing read-only, GP-021 priority. No new grants or host changes.
+
+## DEC-012 — G02 accepted, F selections, Codex protected
+See [DEC-012](DEC-012.md). G READY_FOR_COORDINATED_SLOT / paused, all G slots DENIED, B removal not authorized. Codex critical KEEP; F01-02 exact BuildBuddy installer hold lifted conditionally; Aura installer and Battle.net approved for pending F02 (no execution grant; Battle.net route unresolved). F01 unchanged otherwise, await report/release. Opera/Ubisoft KEEP; ScreenToGif not selected. No host changes.

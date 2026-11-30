@@ -20,3 +20,6 @@
 - Nie używaj Win32_Product; może uruchomić naprawy MSI. Nie publikuj prywatnej inwentaryzacji.
 - Zapisuj raporty w Reports/ i podawaj zweryfikowany SHA commita. Każdy wykonawca pracuje na przydzielonej gałęzi/pliku; dyrygent integruje zmiany.
 - Operacje przeniesienia do kosza na tym samym woluminie nie zwalniają miejsca. Kompresja: raportuj zmniejszenie alokacji, hash przed/po dla plików wymagających integralności, oraz rzeczywistą zmianę wolnego miejsca oddzielnie.
+
+## Operator-specific protected applications (DEC-012)
+- Preserve standalone Codex (OpenAI.Codex): required for operator access to Astra. No uninstall, package/data cleanup, closing its needed sessions or startup changes absent separate explicit instruction. Prior ChatGPT Desktop exit does not authorize Codex changes. Opera GX and Ubisoft Connect retained under DEC-011; preserve their profiles/data and For Honor access. Steam protected. See latest Coordination decisions for exact scope.
