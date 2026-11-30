@@ -1,0 +1,26 @@
+# Remaining system optimization plan — 2026-11-30
+
+Goal: reduce unnecessary background resource usage and reclaim disk space without impairing the active Unreal/agent workflow. Checkpoints <=15 minutes, with verified evidence and real commits. No restart, foreground takeover, or build interference without coordination. Stop if a new build is detected during storage-heavy operations.
+
+## Protected scope
+- NVIDIA/DirectX shader caches, Unreal DDC and live project intermediates, source trees, unique test evidence, packaged artifacts needed by current work.
+- Browser profiles, active agent tabs, credentials, repositories, Google Drive data, ReMCP/network connectivity, Windows security, update and hardware/audio/input drivers.
+- Windows Installer and ProgramData Package Cache are not generic temporary directories.
+- Never broadly clear Temp: it contains real automation profiles and test workspaces.
+
+## Ordered remaining work
+| Priority | Action | Evidence/gate |
+|---|---|---|
+| P0 | Finish reversible compression of identified old isolated ASTFire test-host PCH files | Explicit path, exact size, age, no active build, SHA-256 unchanged, allocated-byte reduction. No active project PCH modification. |
+| P1 | Establish artifact-retention process for completed plugin packaging runs | Inventory generated HostProject intermediates separately from Source, binaries, logs and evidence. Keep originals if uncertain; propose cleanup only after verifying delivery and retention requirements. Prevent repeat growth instead of repeatedly purging caches. |
+| P2 | Finish application/background review | Epic launcher remains installed; graceful exit only if no active download/game/build and desktop available. Razer Game Manager restarts on demand; preserve hardware functions. Incredibuild services already stopped; a subsequent successful local UBA build was observed. Uninstall only if selected. |
+| P3 | Optional installed apps review | Rank by measured storage and observed runtime, not number of entries. Whiteboard, Phone Link and legacy Mail are possible candidates, but preserve user data and do not infer that absence of a process means unused. |
+| P4 | Post-restart verification | Coordinate reboot when agents are idle; confirm removed services/drivers, autoruns, RAM/commit/pagefile and storage. Confirm representative Unreal build and audio/input/remote connectivity. |
+| P5 | Browser/resource follow-up | Main Chrome profile is the largest current app working set; isolated automation profile is much smaller in the observed snapshot. Do not blanket-discard agent tabs. Diagnose actual tab activity only with permission and target inactive sessions. |
+
+## Exit criteria
+- All initially selected applications removed or explicitly documented as remaining with reason.
+- No active unnecessary high-memory background process that can safely be stopped; preserve functionality.
+- Storage changes report verified allocated bytes and actual volume-free changes separately.
+- CPU comparisons must be controlled; live samples remain descriptive, not causal.
+- Stop making speculative tweaks when remaining gains are marginal or risk exceeds benefit.
