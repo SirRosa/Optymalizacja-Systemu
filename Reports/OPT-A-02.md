@@ -1,0 +1,14 @@
+# OPT-A — checkpoint 02 / DEC-002
+2026-11-30. Final delivery: BLOCKED_COORDINATION / DEFERRED P0, P1 policy ACCEPTED_STATIC. Both OPT-A slots RELEASED. No further idle checkpoints.
+
+## Admission
+Read exact DEC-002 at 0fbdce12190cc21b76b08bb76d2db6d5c188a348 and current Coordination/Current.md on main. DEC-002 grants HOST_MUTATION and HEAVY_IO conditionally for a single checkpoint, explicitly requires stopping on a newer reservation, active build/test or unknown status, and prioritizes GP-021 over marginal savings.
+
+Fresh PWG v3 main: f251522281505be6f41aaa9375072615254390f5. GP-020-Progress.md now explicitly RESUMED_BY_OPERATOR / OPEN / PARTIAL, with GP-021 sole conductor and D2 resumed. [Current GP021-Resume-P1 allocation](https://github.com/SirRosa/Sirroh-AST---Where-Noita-meet-Rain-World-PWG-V3/blob/f251522281505be6f41aaa9375072615254390f5/Docs/Stages/GP-020/Coordination/GP021-Resume-P1.md) gives D2 exclusive conditional UE/BUILD slot, including materially justified build and possible admitted runtime. Actual D2 branch work/gp-020-d head 0badcfab8282918dc90cfd6f0447ea83cafc8b7f; AUTO-P07 head 2266387cbc55fb4349091d055d139a9c3ceccb19; AUTO released. A conditional reservation still counts as a reservation under DEC-002. No inference of permission from lack of process activity. Admission failed on coordination before any host operation; no additional ReMCP resource/handle/hash reads because DEC-002 explicitly requires immediate release.
+
+## Delivery and evidence
+- P0 exact target previously identified and ACCEPTED_SCOPED in DEC-002. Compression NOT_RUN / BLOCKED_COORDINATION / DEFERRED. No new file changes, no deletion, no compaction, no hash passes. Historical logical length 2,574,843,872 bytes; historical allocation 2,574,843,904 bytes; estimated saving ~1.53 GiB, NOT a measured saving. New pre/post allocation and C: volume delta NOT_RUN. No rollback required.
+- P1 retention policy from OPT-A-01 accepted as proposal. Exact target and manifest contract already delivered there. New local manifest persistence NOT_RUN: host mutation grant not admitted. No automatic cleanup authorized. Incomplete packaging host remains KEEP. Existing backups untouched. Prior caveat remains: eight compressed PCH attributes observed, seven local CSV hash entries; eighth hash not independently corroborated. No repetition.
+- No D: scan, no UE/desktop/reboot, no other project modification, no host process launched.
+- HOST_MUTATION RELEASED; HEAVY_IO RELEASED; DESKTOP DENIED. No ongoing work or processes from this checkpoint.
+- Recommendation: close OPT-A as scoped accepted static delivery with explicitly deferred compression and manifest persistence, prioritize GP-021. No additional OPT-A checkpoint unless conductor later explicitly reopens with a nonconflicting grant. Main/coordination files not edited; conductor owns integration and slot ledger.
