@@ -23,3 +23,6 @@ See [DEC-002](DEC-002.md). OPT-A: PARTIAL / P0 identification and P1 static acce
 
 ## DEC-003 — OPT-B
 See [DEC-003](DEC-003.md). OPT-B audit P2/P3/P5 ACCEPTED_SCOPED, implementation NOT_RUN, all B slots DENIED. Await user decision on ChatGPT Desktop/Epic ordinary exit; no other changes recommended. OPT-A conditional grant unchanged; OPT-C offline accepted; D deferred.
+
+## DEC-004 — OPT-A closed, OPT-B conditional ordinary exit
+See [DEC-004](DEC-004.md). A slots RELEASED, P0 deferred, P1 static accepted. B conditional HOST_MUTATION only for approved ordinary app exit; HEAVY_IO/DESKTOP/UE/BUILD/REBOOT DENIED. GP-021 priority. No uninstall. C offline accepted, D deferred.
