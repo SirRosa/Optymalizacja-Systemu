@@ -1,0 +1,19 @@
+# Koordynacja — DEC-001 (2026-11-30)
+
+Baseline przejęcia: c0c88734f74881201b150220bf42f78ae990e780. Odczytano AGENTS, CONDUCTORS, HANDOFF, OptimizationPlan i raporty 01–08. Main był zgodny z handoff. Nie resetowano stanu. ReMCP online, lekka inspekcja: ok. 16,86 GiB wolnej pamięci fizycznej (metoda narzędzia, nie sześciopróbkowy Available RAM), C: ok. 43,15 GiB wolne, 18,8% CPU w pojedynczej próbce. Lista 274 procesów nie wykazała nazw typowych dla UE/build; to tylko chwilowy odczyt, nie dowód braku rezerwacji ani testów. Nie wykonano zmian hosta.
+
+## Kolejność i stan
+| Pakiet | Priorytety | Status | Uprawnienia początkowe |
+|---|---|---|---|
+| OPT-A | P0/P1 | ASSIGNED — oczekuje uruchomienia czatu | tylko lekki odczyt, analiza retencji; kompresja czeka na slot |
+| OPT-B | P2/P3/P5 | ASSIGNED — oczekuje uruchomienia czatu | lekki odczyt, analiza raportów i kandydatów; bez zmian |
+| OPT-C | P4 i odbiór | ASSIGNED — oczekuje uruchomienia czatu | offline, repo-only |
+| OPT-D | P6 | PLANNED / DEFERRED | brak prac na D: |
+
+P5 włączono do B zamiast tworzyć E: największe pozostałe obciążenia aplikacji i Chrome mają wspólną metodykę; unikać kolejnej sesji i narzutu pamięci. C przygotowuje odbiór niezależnie, lecz wykonanie benchmarku dopiero po A/B. Nie powielać wcześniejszych testów. P0 dotyczy dokładnie ostatniego starego PCH z raportu 08. P1 ma ograniczyć odrastanie zbędnych artefaktów; bez zmian w innych repozytoriach. B priorytetyzuje zysk RAM/CPU i dysku, nie liczbę wyłączonych usług. Opcjonalne aplikacje wymagające decyzji użytkownika zebrać w jednym raporcie.
+
+## Sloty
+HOST_MUTATION: DENIED; HEAVY_IO: DENIED; DESKTOP: DENIED; REBOOT: DENIED; UE/BUILD: DENIED. Wszyscy mogą pracować offline; A/B mają jedynie lekki odczyt ReMCP. Żaden wykonawca nie może sam sobie przyznać slotu. Dyrygent wyda osobną decyzję po uzgodnieniu okna z aktywnymi dyrygentami UE; A otrzyma pierwszeństwo do HOST_MUTATION + HEAVY_IO, następnie ewentualnie B do HOST_MUTATION. Nigdy równolegle. Przed każdym ciężkim elementem kontrola UE/UBT/UAT/UBA, shader workers, zasobów i bieżącej rezerwacji; przy wykryciu aktywności zatrzymać na bezpiecznej granicy, nie zabijać procesów. Reboot wymaga jawnej zgody użytkownika, UE/BUILD wymaga koordynacji. Nie interpretować chwilowego braku procesów jako zgody.
+
+## Integracja i zamknięcie
+Dyrygent sprawdza commit, pliki, dowody i spójność z ograniczeniami. W przypadku PARTIAL rozdziela rzeczywisty bloker od niewykonanych prac; nie wymaga ponownego testowania dowodów zaakceptowanych. Dopiero po A/B i kontroli C zebrać decyzje użytkownika (opcjonalne usunięcia, ewentualny restart). Po uzgodnionym oknie walidacji potwierdzić trwałość ustawień i funkcjonalność, ocenić marginalne korzyści; zakończyć etap, gdy ryzyko przewyższa zysk. D: dopiero na odrębne polecenie. Raporty delegacji nie oznaczają pracy wykonawców: użytkownik uruchamia czaty ręcznie.
