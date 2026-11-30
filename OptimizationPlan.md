@@ -28,3 +28,6 @@ User requested this as a later phase, after current background and C: optimizati
 - Storage changes report verified allocated bytes and actual volume-free changes separately.
 - CPU comparisons must be controlled; live samples remain descriptive, not causal.
 - Stop making speculative tweaks when remaining gains are marginal or risk exceeds benefit.
+
+## P7 — expanded C: optimization (DEC-006)
+Operator reopened C: storage and redundant application audit. OPT-E (read-only audit) → conductor exact batch approval → OPT-F (sole authorized executor), with disjoint light E audits overlapping approved F work. See [pipeline](Tasks/OPT-EF/Pipeline.md). P6 remains deferred. Existing protections and accepted evidence remain binding. No extra UE tests, no competing I/O or desktop use, no bulk deletion.

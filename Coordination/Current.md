@@ -29,3 +29,6 @@ See [DEC-004](DEC-004.md). A slots RELEASED, P0 deferred, P1 static accepted. B 
 
 ## DEC-005 — active phase closed scoped
 See [DEC-005](DEC-005.md). A/B closed with explicit deferrals; C offline accepted, P4 NOT_RUN; D deferred. All optimization slots released/denied. No active executor. GP-021 priority. Overall PARTIAL / NO_REBOOT; no new host work without decision.
+
+## DEC-006 — P7 C: expanded audit/execution
+See [DEC-006](DEC-006.md) and [pipeline](../Tasks/OPT-EF/Pipeline.md). OPT-E ASSIGNED (read-only/light); OPT-F PLANNED / NOT_DISPATCHED; all mutation/heavy/desktop/build/reboot slots DENIED until explicit batch decision. E/F pipeline supersedes previous E Chrome proposal and reopens only C: optimization; GP-021 priority, D deferred, A/B closed, P4 deferred. No host changes.
