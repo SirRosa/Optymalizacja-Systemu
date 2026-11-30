@@ -26,3 +26,6 @@ See [DEC-003](DEC-003.md). OPT-B audit P2/P3/P5 ACCEPTED_SCOPED, implementation 
 
 ## DEC-004 — OPT-A closed, OPT-B conditional ordinary exit
 See [DEC-004](DEC-004.md). A slots RELEASED, P0 deferred, P1 static accepted. B conditional HOST_MUTATION only for approved ordinary app exit; HEAVY_IO/DESKTOP/UE/BUILD/REBOOT DENIED. GP-021 priority. No uninstall. C offline accepted, D deferred.
+
+## DEC-005 — active phase closed scoped
+See [DEC-005](DEC-005.md). A/B closed with explicit deferrals; C offline accepted, P4 NOT_RUN; D deferred. All optimization slots released/denied. No active executor. GP-021 priority. Overall PARTIAL / NO_REBOOT; no new host work without decision.
