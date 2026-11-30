@@ -50,3 +50,6 @@ See [DEC-011](DEC-011.md). Opera GX and Ubisoft Connect KEEP; E02 Aura installer
 
 ## DEC-012 — G02 accepted, F selections, Codex protected
 See [DEC-012](DEC-012.md). G READY_FOR_COORDINATED_SLOT / paused, all G slots DENIED, B removal not authorized. Codex critical KEEP; F01-02 exact BuildBuddy installer hold lifted conditionally; Aura installer and Battle.net approved for pending F02 (no execution grant; Battle.net route unresolved). F01 unchanged otherwise, await report/release. Opera/Ubisoft KEEP; ScreenToGif not selected. No host changes.
+
+## DEC-013 — E03/F01 accepted; G priority pending GP-021 coordination
+See [DEC-013](DEC-013.md). F01 CLOSED_PARTIAL 3/9, 169,902,080 B verified allocation removed; all F slots RELEASED/DENIED, F02 pending. E03 accepted, E paused pending targeted deeper inventory. G next priority, no grant until affirmative GP-021 window confirmation and fresh conductor decision; all G slots DENIED. No host changes by conductor.
