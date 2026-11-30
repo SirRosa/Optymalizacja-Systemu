@@ -35,3 +35,6 @@ See [DEC-006](DEC-006.md) and [pipeline](../Tasks/OPT-EF/Pipeline.md). OPT-E ASS
 
 ## DEC-007 — P8 Unreal installation consolidation
 See [DEC-007](DEC-007.md) and [OPT-G assignment](../Tasks/OPT-G/Assignment.md). OPT-G ASSIGNED for G1/G2 read-only/light, G3 plan only; G4/G5 NOT_AUTHORIZED. E/F exclude engine installation targets; F remains pending E batch. All G slots DENIED. GP-021 priority. Exact known installation metadata on either volume permitted; D: broad audit still deferred. No host changes.
+
+## DEC-008 — E01 accepted; E02 active, F01 pending approval
+See [DEC-008](DEC-008.md). E01 ACCEPTED_SCOPED / inventory PARTIAL; E02 targeted larger candidate audit, read-only/light. F NOT_DISPATCHED pending operator selection of exact meaningful batch. All slots DENIED, G read-only independent, GP-021 priority, D deferred. No host changes.
